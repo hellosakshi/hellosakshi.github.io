@@ -131,3 +131,6 @@ details p { margin: 0 0 18px; text-wrap: pretty; }
 .client { margin: 30px 0 6px; font-size: 1.15rem; font-weight: 600; color: var(--blue); }
 .client:first-child { margin-top: 0; }
 .client span { font-size: 1rem; font-weight: 400; color: var(--muted); }
+#skills { padding-bottom: 0; }
+#skills dl { grid-template-columns: 270px 1fr; }
+@media (max-width: 760px) { #skills dl { grid-template-columns: 1fr; } }
